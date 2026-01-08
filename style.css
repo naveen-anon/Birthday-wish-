@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* LOGIN */
+.login-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 1.5s ease;
+}
+
+.login-box h2 {
+  margin-bottom: 15px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.login-box button {
+  background: #ff5f7e;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #ff3f6c;
+}
+
+/* WISH PAGE */
+.wish-page {
+  display: none;
+  text-align: center;
+  color: white;
+  animation: fadeIn 2s ease;
+}
+
+.wish-page h1 {
+  font-size: 40px;
+  animation: pop 2s infinite alternate;
+}
+
+.sub-text {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* BALLOONS */
+.balloon {
+  position: absolute;
+  bottom: -150px;
+  width: 60px;
+  height: 80px;
+  border-radius: 50%;
+  animation: float 6s infinite ease-in-out;
+}
+
+.balloon1 { left: 20%; background: #ff6f91; }
+.balloon2 { left: 50%; background: #ffc75f; animation-delay: 1s; }
+.balloon3 { left: 75%; background: #845ec2; animation-delay: 2s; }
+
+/* ANIMATIONS */
+@keyframes float {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-600px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pop {
+  from { transform: scale(1); }
+  to { transform: scale(1.1); }
+  }
